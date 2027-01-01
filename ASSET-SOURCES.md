@@ -20,3 +20,5 @@
 - og.jpg: https://www.pexels.com/photo/7031616/
 
 - hero-editorial.webp, hero-editorial-1000.webp: original generated architectural interior illustration, OpenAI ImageGen; not a photo of a completed client project.
+- hero-balcony-v4.webp, hero-balcony-v4-1000.webp: original generated architectural loggia illustration, OpenAI ImageGen; not a photograph of a completed client project.
+- Montserrat (SIL OFL 1.1), local Cyrillic and Latin webfonts; license included in assets/fonts/LICENSE-Montserrat.txt.
