@@ -18,3 +18,5 @@
 - wall.webp: https://www.pexels.com/photo/16068765/
 - wall-1200.webp: https://www.pexels.com/photo/16068765/
 - og.jpg: https://www.pexels.com/photo/7031616/
+
+- hero-editorial.webp, hero-editorial-1000.webp: original generated architectural interior illustration, OpenAI ImageGen; not a photo of a completed client project.

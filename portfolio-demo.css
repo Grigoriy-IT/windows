@@ -73,3 +73,26 @@
 .v-page .bar__mark{display:inline-flex;align-items:center;gap:.55rem;letter-spacing:-.045em;font-size:1.28rem;font-weight:750;line-height:1;white-space:nowrap;color:#29231d}
 .v-page .bar__logo{display:block;width:34px;height:34px;flex:none}
 @media(max-width:860px){.v-page .bar__mark{font-size:1.12rem;gap:.35rem}.v-page .bar__logo{width:29px;height:29px}}
+
+/* Editorial hero only: inset photography, warm composition, independent copy. */
+.v-page #okno{box-sizing:border-box;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(2rem,4vw,4.5rem);align-items:center;height:auto;min-height:100svh;padding:clamp(7.5rem,12vh,9rem) var(--v-gutter) clamp(3rem,7vh,5rem);background:#f4f2ee;overflow:hidden}
+.v-page #okno .hero__back{position:relative;grid-area:1/2;inset:auto;aspect-ratio:3/2;width:100%;height:auto;overflow:hidden;border-radius:4px;box-shadow:0 12px 38px -25px #45372f55;transform:none!important}
+.v-page #okno .hero__back img{object-fit:cover;object-position:center;filter:none}
+.v-page #okno .hero__col{position:relative;grid-area:1/1;inset:auto;width:auto;height:auto;padding:0;display:block;background:transparent;border:0}
+.v-page #okno .hero__copy{max-width:39rem}
+.v-page #okno .hero__label{font-size:.82rem;font-weight:650;letter-spacing:.055em;text-transform:uppercase;margin-bottom:1.55rem;color:#765632}
+.v-page #okno .hero__copy h1{font-size:clamp(2.6rem,4.25vw,4.6rem);font-weight:680;line-height:1.02;letter-spacing:-.05em;margin:0 0 1.65rem}
+.v-page #okno .hero__copy h1 span{display:block}
+.v-page #okno .hero__accent{color:#926231}
+.v-page #okno .hero__copy .v-lede{font-size:clamp(1rem,1.35vw,1.22rem);max-width:30rem;line-height:1.57;margin:0;color:#433d36}
+.v-page #okno .hero__cta{display:flex;flex-direction:column;align-items:flex-start;gap:.7rem;margin-top:1.8rem}
+.v-page #okno .hero__hint{display:block;color:#71695d;font-size:.86rem;line-height:1.45;margin:0}
+@media(max-width:860px){
+ .v-page #okno{display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:1.65rem;min-height:100svh;padding:90px var(--v-gutter) 2rem}
+ .v-page #okno .hero__back{order:1;aspect-ratio:3/2;width:100%;height:auto;border-radius:4px}
+ .v-page #okno .hero__col{order:2;width:100%;padding:0}
+ .v-page #okno .hero__label{font-size:.75rem;margin-bottom:.75rem}
+ .v-page #okno .hero__copy h1{font-size:clamp(2.25rem,10vw,3rem);margin-bottom:1rem}
+ .v-page #okno .hero__copy .v-lede{font-size:1rem;line-height:1.5}
+ .v-page #okno .hero__cta{margin-top:1.35rem;gap:.55rem}
+}
