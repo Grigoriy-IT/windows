@@ -1,0 +1,4 @@
+@font-face{font-family:Onest;src:url(onest-cyrillic-wght-normal.woff2) format("woff2");font-style:normal;font-weight:100 900;font-display:swap;unicode-range:U+0400-052F,U+2116}
+@font-face{font-family:Onest;src:url(onest-latin-wght-normal.woff2) format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:"Golos Text";src:url(golostext-cyrillic.woff2) format("woff2");font-style:normal;font-weight:400 900;font-display:swap;unicode-range:U+0400-052F,U+2116}
+@font-face{font-family:"Golos Text";src:url(golostext-latin.woff2) format("woff2");font-style:normal;font-weight:400 900;font-display:swap}

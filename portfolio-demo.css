@@ -1,0 +1,15 @@
+
+@media(max-width:860px){.sticky-cta{z-index:34}}
+.portfolio-dialog{margin:auto;box-sizing:border-box;width:min(480px,calc(100vw - 28px));max-height:calc(100dvh - 28px);overflow:auto;border:1px solid #aeb8ac65;border-radius:12px;padding:28px;background:#fff;color:#161c19;box-shadow:0 24px 70px #0005;font:400 15px/1.5 system-ui,sans-serif}
+.portfolio-dialog::backdrop{background:#050a09b5;backdrop-filter:blur(4px)}
+.portfolio-dialog h2{margin:0 35px 5px 0;font-size:clamp(22px,6vw,29px);letter-spacing:-.03em;line-height:1.15}
+.portfolio-dialog p{margin:0 0 16px}
+.portfolio-dialog .demo-small{font-size:13px;color:#59635c}
+.portfolio-dialog label{display:grid;gap:7px;font-size:14px;font-weight:600;margin:13px 0}
+.portfolio-dialog :is(input,select){border:1px solid #acb7ac;border-radius:5px;width:100%;padding:12px;background:#f8faf8;color:#161c19;font:inherit;min-height:44px}
+.portfolio-dialog .demo-button{display:block;width:100%;border:0;border-radius:7px;background:var(--demo-accent,#2c6a4e);color:var(--demo-ink,white);font:600 16px/1.25 system-ui,sans-serif;padding:13px;min-height:48px;cursor:pointer;margin-top:18px}
+.portfolio-dialog .demo-close{position:absolute;right:13px;top:13px;border:0;background:transparent;font:400 28px/1 system-ui;cursor:pointer;width:40px;height:40px;color:#161c19}
+.portfolio-dialog .demo-result{padding:15px;margin-top:12px;border-radius:5px;background:#ebf0ec;font-weight:600;min-height:42px}
+.portfolio-dialog [hidden]{display:none}
+.portfolio-dialog :focus-visible{outline:2px solid #22624b;outline-offset:3px}
+.portfolio-footnote{font:500 13px/1.4 system-ui,sans-serif;opacity:.8}
